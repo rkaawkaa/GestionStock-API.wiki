@@ -4,7 +4,7 @@ Pour les renseignements généraux concernant ce projet comme :
 - Les technologies utilisées
 - Les fonctionnalités
 - L'installation
-- Le cadre et la description générale du projet
+- Le cadre et la description générale du projet<br>
 , nous conseillons d'aller lire le readme : [Consulter le README](https://github.com/rkaawkaa/GestionStock-API#readme).
 
 ## SOMMAIRE :
