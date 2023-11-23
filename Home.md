@@ -5,7 +5,7 @@ Pour les renseignements généraux concernant ce projet comme :
 - Les fonctionnalités
 - L'installation
 - Le cadre et la description générale du projet
-, nous conseillons d'aller lire le readme : [Consulter le README](https://forge.iut-larochelle.fr/k8s-iut-info/etudiants/lp-dwcs-2022-23/groupe-3/api/-/blob/main/README.md).
+, nous conseillons d'aller lire le readme : [Consulter le README](readme).
 
 ## SOMMAIRE :
 
