@@ -1,0 +1,3 @@
+Le dossier "vendor" contient toutes les dépendances tierces de l'application, y compris les bibliothèques Symfony, les composants et les bundles, qui sont installées via Composer, un gestionnaire de dépendances pour PHP. Ces dépendances sont nécessaires pour que l'application fonctionne correctement et permettent aux développeurs de réutiliser des fonctionnalités éprouvées et maintenues par la communauté. Le dossier "vendor" est généralement exclu des contrôles de version pour éviter de stocker de gros fichiers binaires dans le dépôt et pour permettre une installation plus rapide des dépendances lors du clonage ou de la mise à jour du projet.
+<br><br>
+**Retour à la page Home en cliquant [ici](home)**
