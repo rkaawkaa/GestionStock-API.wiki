@@ -1,0 +1,11 @@
+Les fichiers du dossier state sont utilisés pour fournir des données dynamiques aux opérations d'API Platform. Les classes fournies implémentent l'interface ProviderInterface ou ProcessorInterface. Elles sont utiles pour créer la logique métier des routes.
+<br><br>
+**AvailableMaterialProvider:** ce fichier fournit une liste de tous les matériaux disponibles pour l'emprunt en recherchant dans la base de données tous les matériaux ayant le statut "disponible". Cette classe est utilisée pour fournir des données à une opération GET de l'API pour obtenir une liste de tous les matériaux disponibles à emprunter.
+<br><br>
+**BorrowedMaterialProvider:** ce fichier fournit une liste de tous les matériaux actuellement empruntés en recherchant dans la base de données tous les emprunts en cours. Il crée ensuite une liste de DTO BorrowedMaterial pour chaque emprunt actif, qui contient des informations sur le matériel emprunté et l'emprunteur. Cette classe est utilisée pour fournir des données à une opération GET de l'API pour obtenir une liste de tous les matériaux actuellement empruntés.
+<br><br>
+**InQueueMaterialProvider:** ce fichier fournit une liste de tous les matériaux en attente d'emprunt en recherchant dans la base de données tous les matériaux ayant le statut "en attente". Pour chaque matériel en attente, il recherche le dernier emprunt enregistré dans la base de données et crée une liste de DTO InQueueMaterial qui contient des informations sur le matériel, son statut et la date prévue de son retour. Cette classe est utilisée pour fournir des données à une opération GET de l'API pour obtenir une liste de tous les matériaux en attente d'emprunt.
+<br><br>
+**ReturnMaterialProcessor:** ce fichier gère la logique pour enregistrer le retour d'un matériel emprunté. Il recherche le matériel en fonction de son ID, met à jour l'emprunt associé en définissant borrowActive sur false et en ajoutant un commentaire de retour et une date de retour (s'ils sont fournis dans la requête). Enfin, il met à jour le statut et les détails du matériel en fonction des informations fournies dans la requête. Cette classe est utilisée pour fournir une opération POST de l'API pour enregistrer le retour d'un matériel emprunté.
+<br><br>
+**Retour à la page Home en cliquant [ici](home)**
