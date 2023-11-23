@@ -20,6 +20,6 @@ Le dossier "src" est le cœur du projet, contenant tous les fichiers PHP nécess
 **Le dossier "config"** est utilisé pour stocker la configuration de l'application. Il contient des fichiers de configuration pour différents aspects de l'application, tels que la configuration de la base de données, la sécurité, les routes, les services, les paramètres globaux, les templates, etc.
 <br><br><br>
 Voici ici un schéma de notre base de données :<br>
-![image](uploads/89000a24519cfc7135efe47d7669cc0a/image.png)
+![image](https://github.com/rkaawkaa/GestionStock-API/assets/88223901/98400dfb-138b-4648-9640-69f4a9a0c5f5)
 <br><br><br>
 **Retour à la page Home en cliquant [ici](home)**
